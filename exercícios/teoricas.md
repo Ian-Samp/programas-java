@@ -3,23 +3,22 @@
 ### Questão 1.
 > Em uma aplicação bancária, um desenvolvedor declarou todos os atributos da
 > classe ContaBancaria como públicos, permitindo que qualquer outra classe alterasse
-> diretamente seus valores, inclusive o saldo da conta.
-
+> diretamente seus valores, inclusive o saldo da conta.  
 > a) Quais problemas essa decisão de implementação pode ocasionar?  
 
-R1.: Declarar os atributos da classe ContaBancária é um problema pois pode resultar na alteração
+R.: Declarar os atributos da classe ContaBancária é um problema pois pode resultar na alteração
 de seus valores por qualquer outra classe.
 
 
 > b) Como essa classe poderia ser implementada de maneira a garantir a integridade dos seus dados?
 
-R2.: Bastaria utilizar o conceito de encapsulação, tornando os atributos que não devem ser alterados por qualquer
+R.: Bastaria utilizar o conceito de encapsulação, tornando os atributos que não devem ser alterados por qualquer
 classe como "private" ou "protected".
 
 
 > c) Apresente um exemplo em Java que demonstre a solução proposta.
 
-R3.:
+R.:
 ```
 public class ContaBancaria
 {
@@ -34,3 +33,36 @@ public class ContaBancaria
   public void setSaldo(double saldo) { this.saldo = saldo; }
 }
 ```
+
+### Questão 2
+> Considere um sistema acadêmico que possui as classes Pessoa, Estudante, Professor e TecnicoAdministrativo.  
+> a) Como essas classes poderiam ser organizadas para evitar a duplicação decódigo?
+
+R.: A classe "Pessoa" poderia ser uma interface ou classe abstrata, enquanto as demais classes herdam suas propriedades.
+
+
+> b) Quais atributos e métodos poderiam ser compartilhados entre essas classes?
+
+R.:
+- Atributos: nome, cpf, idade;
+- Métodos: entradaFaculdade(), saidaFaculdade();
+
+
+> c) Quais atributos e comportamentos seriam específicos de cada classe?
+
+R.:
+Estudante
+- Atributos: matricula, semestre;
+- Métodos: abrirChamado(), 
+
+Professor
+- Atributos:
+- Métodos:
+
+TecnicoAdministrativo
+- Atributos:
+- Métodos:
+
+> d) Represente a solução proposta por meio de um diagrama de classes UML
+
+R.:
