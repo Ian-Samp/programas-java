@@ -53,16 +53,20 @@ R.:
 R.:
 Estudante
 - Atributos: matricula, semestre;
-- Métodos: abrirChamado(), 
+- Métodos: entradaFaculdade() dá ao aluno as opções de assistirAula() ou abrirChamado();
 
 Professor
-- Atributos:
-- Métodos:
+- Atributos: id, materia;
+- Métodos: entradaFaculdade() permite o professor darAula();
 
 TecnicoAdministrativo
-- Atributos:
-- Métodos:
+- Atributos: id;
+- Métodos: entradaFaculdade() permite o técnico resolverChamado();
+
+saidaFaculdade() tem o mesmo comportamento paara todos.
+
 
 > d) Represente a solução proposta por meio de um diagrama de classes UML
 
 R.:
+![alt text](diagrama.png)
