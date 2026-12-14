@@ -104,3 +104,71 @@ R.: Uma classe abstrata não pode ser instanciada diretamente, mas economiza lin
 contribuindo para uma maior escalabilidade e reutilizabilidade do programa.
 
 
+### Questão 4
+> Uma empresa está desenvolvendo um sistema que deverá permitir a realização de
+> pagamentos por cartão de crédito, PIX e boleto bancário. Cada forma de pagamento
+> possui características e procedimentos distintos, mas todas devem disponibilizar
+> uma operação para realizar o pagamento.  
+> a) Qual recurso da linguagem Java poderia ser utilizado para estabelecer um contrato comum entre essas classes?
+
+R.: O recurso de interface: a classe de cada tipo de pagamento implementa uma interface que fornece o método abstrato `operacao()`.
+
+> b) Como esse recurso poderia facilitar a inclusão de novas formas de pagamento?
+
+R.: Uma inteerface simplifica o processo de inclusão de uma nova forma de pagamento pois a permite o uso de polimorfismo (várias formas de comportamento para um mesmo método) e um acoplamento fraco para a nova classe (permitindo que dependa da interface mas podendo herdar outra classe).
+
+> c) Seria possível resolver esse problema utilizando uma classe abstrata? Discuta as diferenças entre as duas abordagens.
+
+R.: Sim. Classes abstratas também podem conter atributos, construtores e métodos concretos, podendo os métodos serem também abstrtos.
+
+> d) Apresente um exemplo de código que represente a solução proposta.
+```
+interface FormaPagamento
+{
+  void operacao();
+}
+```
+```
+public class Pix implements FormaPagamento
+{
+  private double valor;
+  public Pix(double valor) { this.valor = valor; }
+  @Override
+  public void operacao(double valor)
+  {
+    System.out.println("Realizando transação com PIX no valor de R$ " + valor);
+  }
+}
+```
+```
+public class Boleto implements FormaPagamento
+{
+  private double valor;
+  public Boleto(double valor) { this.valor = valor; }
+  @Override
+  public void operacao(double valor)
+  {
+    System.out.println("Realizando transação com Boleto no valor de R$ " + valor);
+  }
+}
+```
+```
+public class CartaoCredito implements FormaPagamento
+{
+  private double valor;
+  public CartaoCredito(double valor) { this.valor = valor; }
+  @Override
+  public void operacao(double valor)
+  {
+    System.out.println("Realizando transação com Cartão de Crédito no valor de R$ " + valor);
+  }
+}
+```
+
+
+
+
+
+
+
+
