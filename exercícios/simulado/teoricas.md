@@ -181,6 +181,69 @@ public class CartaoCredito implements FormaPagamento
 
 ### Questão 5
 
+---
+
+### Questão 6
+Analise o código apresentado a seguir:
+```
+class Calculadora {
+  public int calcular(int a, int b) {
+    return a + b;
+  }
+  public double calcular(double a, double b) {
+    return a + b;
+  }
+  public int calcular(int a, int b, int c) {
+    return a + b + c;
+  }
+}
+```
+```
+class CalculadoraEspecial extends Calculadora {
+  @Override
+  public int calcular(int a, int b) {
+    return a * b;
+  }
+}
+```
+> Considere as seguintes instruções:
+> Calculadora c1 = new Calculadora();
+> Calculadora c2 = new CalculadoraEspecial();
+> System.out.println(c1.calcular(2, 3));
+> System.out.println(c2.calcular(2, 3));
+> System.out.println(c2.calcular(2.0, 3.0));
+> System.out.println(c2.calcular(2, 3, 4));
+
+
+> a) Qual será o resultado de cada instrução?
+
+R.:
+```
+> 5
+> 6
+> 5.0
+> 9
+```
+
+> b) Por que a classe Calculadora pode possuir vários métodos com o mesmo nome?
+
+R.: Por conta do recurso de polimorfismo em Java.
+
+> c) Por que a segunda instrução apresenta um comportamento diferente da primeira?
+
+R.: Porque quem está sendo instanciada na linha é a classe `CalculadoraEspecial`, que é um "tipo" de `Calculadora` (herda suas características).
+
+> d) Identifique e explique os mecanismos da orientação a objetos presentes nesse código.
+
+R.:  
+Sobrecarga:  
+- calcular(int a, int b)  
+- calcular(double a, double b)  
+- calcular(int a, int b, int c)  
+
+Sobrescrita:  
+- calcular(int a, int b) na classe herdada
+
 
 
 
