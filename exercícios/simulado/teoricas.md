@@ -70,3 +70,37 @@ saidaFaculdade() tem o mesmo comportamento paara todos.
 
 R.:
 ![alt text](diagrama.png)
+
+
+### Questão 3
+> Analise o código apresentado a seguir:
+```
+public abstract class Funcionario {
+  private String nome;
+  public Funcionario(String nome) {
+    this.nome = nome;
+  }
+  public String getNome() {
+    return nome;
+  }
+  public abstract double calcularSalario();
+}
+```
+> a) É possível instanciar diretamente um objeto da classe Funcionario? Justifique.
+
+R.: Não, `Funcionário` é uma classe abstrata e por isso não pode ser instanciada diretamente.
+
+> b) Qual é a finalidade do método calcularSalario()?
+
+R.: `calcularSalario()` é um método abstrato e sua finalidade exata deve variar de acordo com classe concreta que estender `Funcionario`.
+
+> c) O que acontece se uma classe concreta que estende Funcionario não implementar o método calcularSalario()?
+
+R.: Ocorre um erro na compilação, a classe concreta é obrigada a implementar o método abstrato da classe que estende.
+
+> d) Qual é a finalidade do construtor em uma classe que não pode ser instanciada diretamente?
+
+R.: Uma classe abstrata não pode ser instanciada diretamente, mas economiza linhas de código que seriam repetidas em classes diferentes,
+contribuindo para uma maior escalabilidade e reutilizabilidade do programa.
+
+
