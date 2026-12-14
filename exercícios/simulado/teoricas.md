@@ -1,15 +1,15 @@
 # Atividade – Programação Orientada a Objetos
 ## Questões Teóricas  
-- [Questão 1](#questao-1)
-- [Questão 2](#questao-2)
-- [Questão 3](#questao-3)
-- [Questão 4](#questao-4)
-- [Questão 5](#questao-5)
-- [Questão 6](#questao-6)
+- [Questão 1](#questão-1)
+- [Questão 2](#questão-2)
+- [Questão 3](#questão-3)
+- [Questão 4](#questão-4)
+- [Questão 5](#questão-5)
+- [Questão 6](#questão-6)
 
 ---
 
-### Questão 1.
+### Questão 1
 > Em uma aplicação bancária, um desenvolvedor declarou todos os atributos da
 > classe ContaBancaria como públicos, permitindo que qualquer outra classe alterasse
 > diretamente seus valores, inclusive o saldo da conta.  
